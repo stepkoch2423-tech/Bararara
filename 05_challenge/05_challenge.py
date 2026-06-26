@@ -20,13 +20,12 @@ def fizzbuzz(max_num):
     five_mul = 'buzz'
     file_path = Path(__file__).with_name('myfile.txt')
     with file_path.open('r') as f:
-        print('i have created')
         num1 = int(f.readline())   
         num2=int(f.readline())        
         max_num = int(f.readline())
          
     # Google for 'range in python' to see what it does
-    for i in range(1,max_num):
+    for i in range(1,max_num + 1):
         # % or modulo division gives you the remainder 
         if i%num1==0 and i%num2==0:
             print(i,three_mul+five_mul)
