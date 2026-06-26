@@ -12,7 +12,7 @@ For all integers between 1 and 99 (include both):
 from pathlib import Path
 
 def fizzbuzz(max_num):
-    "This method implements FizzBuzz"
+    """Read limits from myfile.txt and print the matching FizzBuzz output."""
     
     # adding some redundant declarations on purpose
     # we will make our script 'tighter' in one of coming exercises

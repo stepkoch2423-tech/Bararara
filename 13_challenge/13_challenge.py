@@ -10,7 +10,7 @@ For all integers between 1 and 99 (include both):
 """
 
 def fizzbuzz(max_num):
-    "This method implements FizzBuzz"
+    """Print FizzBuzz results for numbers from 1 up to max_num - 1."""
     
     # adding some redundant declarations on purpose
     # we will make our script 'tighter' in one of coming exercises

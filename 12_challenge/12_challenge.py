@@ -9,9 +9,10 @@ For all integers between 1 and 99 (include both):
     # print fizzbuzz for multiples of 3 and 5"
 """
 class FizzBuzz():
+    """Store the FizzBuzz configuration and run the output loop."""
 
     def __init__(self):
-        "Initializer"
+        """Set the divisors and labels used by the FizzBuzz check."""
         # adding some redundant declarations on purpose
         # we will make our script 'tighter' in one of coming exercises
         self.num1 = 3
@@ -21,7 +22,7 @@ class FizzBuzz():
 
     
     def fizzbuzz(self,max_num):
-        "This method implements FizzBuzz"
+        """Print FizzBuzz results for numbers from 1 up to max_num - 1."""
 
         # Google for 'range in python' to see what it does
         for i in range(1,max_num):

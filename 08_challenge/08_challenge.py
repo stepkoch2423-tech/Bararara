@@ -10,10 +10,10 @@ For all integers between 1 and 99 (include both):
 """
 
 class Fizz_Buzz:
-    "Class to implement FizzBuzz for multiples of 3 and 5"
+    """Store the FizzBuzz behavior inside a class."""
 
     def fizzbuzz(self, max_num):
-        "This method implements FizzBuzz"
+        """Print FizzBuzz results for numbers from 1 up to max_num - 1."""
         
         # adding some redundant declarations on purpose
         # we will make our script 'tighter' in one of coming exercises

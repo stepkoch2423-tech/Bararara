@@ -10,7 +10,7 @@ For all integers between 1 and 99 (include both):
 """
 
 def fizzbuzz(max_num):
-    "This method implements FizzBuzz"
+    """Print FizzBuzz results for numbers from 1 up to max_num - 1."""
     # Google for 'range in python' to see what it does
     for i in range(1,max_num):
         # % or modulo division gives you the remainder 
